@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<component name="MainScene" extends="Scene">
+  <script type="text/brightscript" uri="pkg:/components/MainScene.brs" />
+
+  <children>
+    <Rectangle
+      id="bg"
+      width="1280"
+      height="720"
+      color="0x000000FF" />
+
+    <Video
+      id="video"
+      width="1280"
+      height="720"
+      translation="[0,0]" />
+
+    <Rectangle
+      id="flash"
+      width="1280"
+      height="720"
+      color="0xFFFFFFFF"
+      opacity="0" />
+
+    <Label
+      id="status"
+      translation="[56,44]"
+      width="1100"
+      height="120"
+      text="OLD TV"
+      color="0xFFFFFFFF"
+      opacity="1">
+      <Font
+        role="font"
+        uri="pkg:/fonts/ComicMono.ttf"
+        size="38" />
+    </Label>
+
+    <Timer
+      id="bootFlashTimer"
+      duration="0.10"
+      repeat="false" />
+
+    <Timer
+      id="bootHoldTimer"
+      duration="0.20"
+      repeat="false" />
+
+    <Timer
+      id="bugTimer"
+      duration="1.25"
+      repeat="false" />
+
+    <Timer
+      id="sleepTimer"
+      duration="1800"
+      repeat="false" />
+  </children>
+</component>

@@ -1,0 +1,10 @@
+cd ~/Code/old-tv
+
+cat > manifest <<'EOF'
+title=Old TV
+major_version=0
+minor_version=1
+build_version=00001
+
+ui_resolutions=hd
+EOF

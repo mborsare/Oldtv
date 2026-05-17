@@ -1,0 +1,35 @@
+cat > components/MainScene.xml <<'EOF'
+<?xml version="1.0" encoding="utf-8"?>
+
+<component name="MainScene" extends="Scene">
+  <children>
+    <Video
+      id="video"
+      width="1280"
+      height="720"
+      translation="[0,0]" />
+
+    <Rectangle
+      id="black"
+      width="1280"
+      height="720"
+      color="0x000000FF"
+      opacity="1" />
+
+    <Font
+      id="oldTvFont"
+      uri="pkg:/fonts/ComicMono.ttf"
+      size="38" />
+
+    <Label
+      id="channelBug"
+      translation="[48,40]"
+      width="700"
+      height="80"
+      text=""
+      color="0xFFFFFFFF"
+      font="font:oldTvFont"
+      opacity="1" />
+  </children>
+</component>
+EOF
